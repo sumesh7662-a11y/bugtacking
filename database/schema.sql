@@ -1,0 +1,2 @@
+-- Schema is created idempotently by backend/src/config/initDb.js.
+-- Run from backend: npm run db:init

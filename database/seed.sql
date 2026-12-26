@@ -1,0 +1,2 @@
+-- The initializer safely creates the default administrator when absent.
+-- Email: admin@bugflow.local | Password: Admin@12345 (change after first login).
